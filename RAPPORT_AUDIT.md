@@ -2,6 +2,8 @@
 
 *Audit réalisé le 13/12/2026 sur le commit `7010b3b`, avec Python 3.13.*
 
+> **Mise à jour :** les problèmes bloquants B1 à B6 et l'étape 1 du plan d'action (section 3) sont corrigés dans la PR #1. Le reste du rapport décrit l'état initial.
+
 ---
 
 ## 1. Résumé
