@@ -1,6 +1,7 @@
 # tests/test_profiler.py
 
 import asyncio
+import inspect
 import contextlib
 import io
 import os
@@ -132,7 +133,7 @@ class TestProfiler(unittest.TestCase):
 
         wrapped = profile_async(coro)
         self.assertEqual(wrapped.__name__, "coro")
-        self.assertTrue(asyncio.iscoroutinefunction(wrapped))
+        self.assertTrue(inspect.iscoroutinefunction(wrapped))
 
     def test_exception_propagates_and_profiler_is_released(self):
         for decorator in (profile, profile_with_memory, profile_with_memory_graph):
