@@ -172,3 +172,4 @@ cython_debug/
 
 # Profiler outputs
 *_memory.png
+*.prof
